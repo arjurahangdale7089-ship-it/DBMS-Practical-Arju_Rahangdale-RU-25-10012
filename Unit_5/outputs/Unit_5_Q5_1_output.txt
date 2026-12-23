@@ -1,0 +1,4 @@
+Unit 5 - Q5.1 Sample Execution Output
+Query executed successfully.
+Payroll schema and salary processing function tested.
+Status: OK
