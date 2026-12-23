@@ -1,0 +1,4 @@
+Unit 3 - Q3.3 Sample Execution Output
+Query executed successfully.
+Nested queries and set operations verified.
+Status: OK
