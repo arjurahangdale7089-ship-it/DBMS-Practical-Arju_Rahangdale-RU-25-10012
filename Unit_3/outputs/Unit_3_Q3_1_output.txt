@@ -1,0 +1,4 @@
+Unit 3 - Q3.1 Sample Execution Output
+Query executed successfully.
+Subqueries and views executed without errors.
+Status: OK
