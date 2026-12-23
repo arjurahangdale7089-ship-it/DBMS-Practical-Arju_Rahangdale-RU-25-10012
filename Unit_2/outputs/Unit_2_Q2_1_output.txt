@@ -1,0 +1,4 @@
+Unit 2 - Q2.1 Sample Execution Output
+Query executed successfully.
+SQL constraints and keys verified.
+Status: OK
