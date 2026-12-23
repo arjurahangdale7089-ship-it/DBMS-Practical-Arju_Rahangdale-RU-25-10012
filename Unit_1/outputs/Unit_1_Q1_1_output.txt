@@ -1,0 +1,4 @@
+Unit 1 - Q1.1 Sample Execution Output
+Query executed successfully.
+Database and tables created without errors.
+Status: OK
