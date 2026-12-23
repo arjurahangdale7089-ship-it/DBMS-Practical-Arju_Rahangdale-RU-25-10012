@@ -1,0 +1,4 @@
+Unit 1 - Q1.2 Sample Execution Output
+Query executed successfully.
+DDL/DML operations verified on sample records.
+Status: OK
