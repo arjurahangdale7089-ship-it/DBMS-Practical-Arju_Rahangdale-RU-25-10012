@@ -1,0 +1,4 @@
+Unit 2 - Q2.2 Sample Execution Output
+Query executed successfully.
+SQL joins and aggregate queries verified.
+Status: OK
